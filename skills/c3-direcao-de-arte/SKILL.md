@@ -149,7 +149,7 @@ Máscaras: letra, arco, círculo ou forma orgânica, uma por peça, com duotone 
 - Para temas importantes, gere 2 opções.
 
 ### 8. Carrossel em três camadas
-**Moldura C3 (fixa):** grade e margem de 84 px, rodapé com linha de batimento na cor do tema e logo colorido, marca d'água do logo cinza a 7–10%, um fundo para o carrossel inteiro, última página com "SOLICITE SUA PROPOSTA" e Kaylane Ferraz · (11) 97580-6398 (WhatsApp).
+**Moldura C3 (fixa):** grade e margem de 84 px, rodapé leve com linha de batimento na cor do tema e logo solto (sem barra ou pílula de rodapé: logo branca em fundo escuro, logo colorida em fundo claro), marca d'água do logo cinza a 7–10%, um fundo para o carrossel inteiro, última página com "SOLICITE SUA PROPOSTA" e Kaylane Ferraz · (11) 97580-6398 (WhatsApp).
 
 **Dispositivo (próprio de cada carrossel):** um elemento que só aquele tema tem e que atravessa todas as páginas, mudando um pouco a cada uma: objeto que se move entre páginas, forma que cresce, contagem visível, porta que se abre, linha do tempo. Dois carrosséis da mesma quinzena não usam o mesmo tipo de dispositivo.
 
@@ -178,6 +178,13 @@ Antes de montar, escreva o plano em 4 linhas: cor (4 a 6 hex), tipografia (códi
 5. Diagramação profissional: grade firme, assimetria intencional, hierarquia clara. Foi a maior crítica.
 6. As imagens geradas foram aprovadas; o problema era a composição.
 7. Se ele não gosta da versão nova, volte à anterior aprovada.
+
+### Aprendizados do D02 aprovado (03/12/2026)
+- O carrossel D02 (Dezembro, acidentes de trabalho, fundo escuro, Bebas Neue + Allura) é **régua de nível, não molde**: o que vale copiar é a variedade, não o visual. Os próximos carrosséis têm linguagem própria.
+- O que o cliente aprovou: identidade fixa (fundo, fontes, linha de batimento, marca d'água) e um esqueleto claramente diferente em cada página. Antes de entregar, confira as 6 miniaturas lado a lado.
+- **Sem barra de rodapé.** Logo solto: branca em fundo escuro, colorida em fundo claro.
+- **Cores com liberdade**: pode brincar com a paleta (verde-escuro #014E50, verde-água #009293, turquesa #00B7A9, roxo #8331B4, branco), inclusive fundos escuros, desde que a escolha faça sentido para o tema.
+- **Capa como gancho**: quando ajudar, componha o objeto principal com outros elementos da mesma cena (ex.: capacete + luvas + prancheta + óculos) para a capa ficar mais rica e completa. É uma possibilidade, não uma regra fixa.
 
 ## Nunca
 - Copiar o sistema de uma peça aprovada para outro tema.
