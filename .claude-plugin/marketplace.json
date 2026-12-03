@@ -40,8 +40,7 @@
         "./skills/web-artifacts-builder",
         "./skills/webapp-testing"
       ]
-    }
-    ,
+    },
     {
       "name": "claude-api",
       "description": "Claude API and SDK documentation skill for building LLM-powered applications",
@@ -67,6 +66,16 @@
       "strict": false,
       "skills": [
         "./skills/discernment-nudge"
+      ]
+    },
+    {
+      "name": "c3-direcao-de-arte",
+      "description": "Direção de arte e crítica visual da C3 Saúde Ocupacional: variedade com personalidade em posts, carrosséis, stories e fundos de Teams",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/c3-direcao-de-arte",
+        "./skills/c3-critica-visual"
       ]
     }
   ]
