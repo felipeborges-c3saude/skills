@@ -14,7 +14,7 @@ Ordem de prioridade em qualquer conflito: instruções do projeto > manual de id
 Em dezembro de 2026 as peças ficaram genéricas e idênticas por quatro motivos. Não repita nenhum deles:
 
 1. Só havia regras do que evitar, nenhuma regra de como chegar a algo diferente. Sem gerador, o caminho seguro é sempre o mesmo esqueleto.
-2. A variação foi feita na coisa errada: trocar a fonte e a cor mantendo o mesmo esqueleto não é variedade.
+2. A variação foi feita na coisa errada: trocar a fonte e a cor mantendo o mesmo esqueleto não é variedade. A fonte ajuda, mas só quando serve à ideia tipográfica.
 3. Adjetivos sem definição ("mais personalidade", "mais limpo") levaram a reações extremas: efeitos empilhados ou cópia de um molde.
 4. Um carrossel aprovado virou molde para todos. Aprovação vale para a peça, não para o sistema inteiro.
 
@@ -29,7 +29,7 @@ Escreva em uma linha **como o título e a imagem se tocam**, escolhendo uma inte
 Proibido como ideia tipográfica: "título em 3 camadas no topo à esquerda" sozinho. Isso é estrutura, não ideia.
 
 ### 3. Matriz do mês
-Antes de produzir o lote, monte uma tabela com uma linha por peça e estes 6 eixos:
+Antes de produzir o lote, monte uma tabela com uma linha por peça e estes 7 eixos:
 
 | Eixo | Valores possíveis |
 | --- | --- |
@@ -39,8 +39,9 @@ Antes de produzir o lote, monte uma tabela com uma linha por peça e estes 6 eix
 | Massa do texto | topo, base, lateral esquerda, lateral direita, diagonal, centro |
 | Fundo | branco, claro com brilho, cor da marca chapada, foto, escuro (máx. 1 a cada 6) |
 | Intensidade | contido, padrão, ousado |
+| Voz tipográfica | condensada, arredondada, serifa editorial, display moderna, Poppins (fonte do cardápio F01–F12) |
 
-**Regra de variedade:** duas peças do mesmo mês não podem coincidir em mais de 2 dos 6 eixos. Duas peças seguidas no feed não podem ter o mesmo protagonista nem a mesma massa do texto. A matriz vai junto com a PAUTA CRIATIVA para aprovação.
+**Regra de variedade:** duas peças do mesmo mês não podem coincidir em mais de 3 dos 7 eixos. Duas peças seguidas no feed não podem ter o mesmo protagonista, a mesma massa do texto nem a mesma voz tipográfica. A matriz vai junto com a PAUTA CRIATIVA para aprovação.
 
 O código de composição (C01 a C20) continua sendo registrado no Diário, mas a matriz é que garante a diferença.
 
@@ -68,16 +69,17 @@ Veja `references/kit-carrossel.md`.
 - Uma imagem nova por slide. Nenhuma imagem se repete dentro do carrossel, entre carrosséis ou em relação à capa.
 
 ### 6. Montagem
-Siga `references/grade-e-tipografia.md` (grade, escala tipográfica, máscaras, recortes). Antes de montar, escreva o plano em 4 linhas: cor, tipografia, layout em esboço ASCII, princípio (o que torna esta peça específica).
+Escolha a fonte de título da postagem em `references/cardapio-tipografico.md`, pelo tom do tema e pela ideia tipográfica. Siga `references/grade-e-tipografia.md` (grade, escala tipográfica, máscaras, recortes). Antes de montar, escreva o plano em 4 linhas: cor, tipografia, layout em esboço ASCII, princípio (o que torna esta peça específica).
 
 ### 7. Crítica e registro
 1. Rode a skill `c3-critica-visual` com o render da peça e o grid do mês.
 2. Corrija o que ela apontar. Nunca substitua uma versão: variação vai para artboard novo.
-3. Registre no Diário de Composições incluindo as colunas `interacao`, `intensidade` e `dispositivo`.
+3. Registre no Diário de Composições incluindo as colunas `interacao`, `intensidade`, `fonte` (F01–F12 ou P) e `dispositivo`.
 
 ## O que não fazer
 - Copiar o sistema de uma peça aprovada para outro tema.
 - Variar só a fonte e a cor.
+- Misturar mais de uma fonte de título na mesma peça, ou trocar a fonte de título no meio de um carrossel.
 - Empilhar efeitos para "parecer rico" (diagonais + vidro + pontilhado + foto no número na mesma página).
 - Clichês proibidos pelo projeto: estetoscópio com coração, aperto de mão de banco, lâmpada, globo, cadeado, texto sobre rosto, ícone 3D sem conceito.
 

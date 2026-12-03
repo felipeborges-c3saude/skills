@@ -13,8 +13,11 @@
 
 ## Tipografia
 - **Base:** Poppins em todos os textos de apoio, listas, botão e contato.
-- **Título:** Poppins ou, no máximo, uma fonte de título por mês tirada do Cardápio tipográfico aprovado (biblioteca/cardapio_tipografico_v1.png). Registre a fonte do mês no Diário. Nunca três famílias na mesma peça.
-- **Cursiva:** Sacramento com -webkit-text-stroke de 1–2 px na mesma cor. No máximo uma por peça, sempre menor que a palavra gigante, e não em todas as peças do mês.
+- **Título:** escolhido **por postagem** no Cardápio tipográfico (`cardapio-tipografico.md` e `cardapio_tipografico_v1.png`), conforme o tom do tema. Poppins também vale como título.
+- **Cursiva:** Sacramento (ou F11/F12 do cardápio) com -webkit-text-stroke de 1–2 px na mesma cor. No máximo uma por peça, sempre menor que a palavra gigante, e não em todas as peças do mês.
+- Na mesma peça: no máximo **fonte de título + cursiva + Poppins**. Nunca três estilos brigando.
+- Dentro de um carrossel, a fonte de título é a mesma da capa à última página.
+- Registre o código da fonte (F01 a F12) no Diário.
 
 ### Escala (feed 1080×1440)
 | Papel | Tamanho | Peso |

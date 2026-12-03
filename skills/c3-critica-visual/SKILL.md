@@ -21,8 +21,8 @@ Para cada teste, escreva o resultado (passa / não passa) e a evidência visual 
 3. **Olho semicerrado.** Desfoque a imagem (ou imagine a 5 metros). Existe um único ponto focal? Dá para ler três níveis de hierarquia (o gigante, o título, o apoio)?
 4. **Remoção.** Liste cada elemento com nome e função. Algum pode sair e a peça melhora? Algum não tem função além de "enfeitar"? Nunca sugira compensar com efeito novo.
 5. **Família.** Cubra todo o texto. Ainda parece C3 (protagonista forte, cor da marca ou do mês com força, logo e marca d'água, grafismo da marca)?
-6. **Régua.** Margens de 84 px respeitadas; tudo alinhado a uma coluna ou eixo; nada tampando texto, logo ou botão; áreas livres do formato; fontes certas; contato e datas corretos; afirmação técnica com fonte; cursiva renderizada.
-7. **Matriz.** A peça coincide em mais de 2 dos 6 eixos (interação, protagonista, ponto de vista, massa do texto, fundo, intensidade) com alguma outra peça do mês? Repete protagonista ou massa do texto da peça anterior? Em carrossel: repete imagem, layout de miolo em páginas seguidas, ou o dispositivo de outro carrossel?
+6. **Régua.** Margens de 84 px respeitadas; tudo alinhado a uma coluna ou eixo; nada tampando texto, logo ou botão; áreas livres do formato; fonte de título do cardápio coerente com o tom do tema, no máximo título + cursiva + Poppins, mesma fonte de título no carrossel inteiro; contato e datas corretos; afirmação técnica com fonte; cursiva renderizada.
+7. **Matriz.** A peça coincide em mais de 3 dos 7 eixos (interação, protagonista, ponto de vista, massa do texto, fundo, intensidade, voz tipográfica) com alguma outra peça do mês? Repete protagonista, massa do texto ou voz tipográfica da peça anterior? Em carrossel: repete imagem, layout de miolo em páginas seguidas, ou o dispositivo de outro carrossel?
 8. **Aprovados.** Ao lado das peças-régua (D01 V3, carrossel "ferramenta de trabalho", Teams Janeiro Branco), o acabamento está no mesmo nível?
 
 ## Sinais de genérico (procure ativamente)
