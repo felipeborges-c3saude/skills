@@ -35,6 +35,7 @@ Consolidado em 04/12/2026 depois de D02, D01 V5 e D03 V2. É régua de **nível*
 | --- | --- |
 | **D01 V5** Dezembro Laranja (Figma, página "Feed · D01", artboards V5) | Fundo claro sólido, blocos chapados verde-água mudando de lugar, imagens P&B e 3D dramáticas, Bebas Neue + Allura, laranja como acento |
 | **D03 V2** Gente nova (Figma, página "Feed · D03", artboards V2) | Fundo papel com textura leve, blocos roxos, Unbounded + Allura, página full tela, jogos de palavras (eco vazado, vazado atravessado, manuscrita cruzando, sílabas) |
+| **D09 V3** Seu RH pode passar dezembro cuidando das pessoas (Figma, seção D09, artboards V3) | **Régua de capas** (escolhida pelo cliente em 04/12/2026, pelo carrossel inteiro, não só pela capa): poucos elementos com um eixo esquerdo firme, formas em folha com cópia clara, jogo de palavras em cada página, número + palavra como única progressão, mascote ou objeto sozinho na forma, apoio curto em Poppins. A capa nova precisa ter essa limpeza e esse gancho; não copie o esqueleto. |
 | **D02** Acidentes de trabalho | Impacto e variedade de página (o fundo escuro dele **não** vale para as próximas) |
 | Carrossel "protetor solar também é ferramenta de trabalho" | Acabamento e diagramação de miolo |
 | Página "Moldes" no Figma | Repertório de jogos de palavras e estruturas de página aprovadas, para consulta |
