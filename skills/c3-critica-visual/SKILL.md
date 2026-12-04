@@ -52,6 +52,8 @@ Antes da produção, aplique os testes 2 e 7 ao grid inteiro: o mês parece uma 
 - Efeitos empilhados.
 - Rótulo pequeno em caixa alta acima de todo título; numeração 01/02/03 sem sequência real.
 - Uma palavra destacada em cor em toda peça.
+- Blocos de cor retos e quadrados como forma principal (o padrão é folha, onda, contorno com um canto arredondado ou botão circular).
+- Carrossel sem pelo menos 2 jogos de palavras, ou imagem que não conversa com o tema (canecas num post de fim de ano de SST).
 - Clichês: estetoscópio com coração, aperto de mão de banco, lâmpada, globo, cadeado, texto sobre rosto, ícone 3D sem conceito, tudo centralizado.
 
 ## Exceções aprovadas (não apontar)

@@ -43,7 +43,7 @@ Rejeitados e por quê: D01 V1 (creme + serifa + anel: fraco, sem impacto), D01 V
 
 ### Leveza e cor
 - **Fundo claro e sólido** (cinza-claro #F4F6F8, branco ou papel #F5F3EE) para o carrossel inteiro. **Sem degradê** de fundo e **sem fundo escuro** ou cor agressiva.
-- **Blocos de cor chapados** nas primárias da logo (verde-água #009291 e roxo #60378D): círculo atrás do objeto, faixa na base, coluna lateral, bloco com canto arredondado, foto com canto arredondado. Um por página, mudando de lugar.
+- **Formas de cor arredondadas ou orgânicas** nas primárias da logo (verde-água #009291 e roxo #60378D), aprovadas pelo cliente em 04/12/2026 (referência dele + D05). Bloco reto e chapado vira exceção. Repertório: **folha** (dois cantos grandes em diagonal, os outros pequenos, com cópia mais clara deslocada atrás), **onda** em traço grosso com degradê da própria cor (escuro → claro, serve de fio do carrossel), **contorno fino com um canto arredondado**, **botão circular com ›**, faixa de base só com o canto superior esquerdo grande, foto com canto arredondado ou máscara em folha. Uma forma protagonista por página, mudando de lugar. A forma não substitui o jogo de palavras nem a imagem com conceito (D06 a D12 V1 foram reprovados por blocos quadrados, sem jogo de palavras e com imagem sem sentido, como canecas no fim de ano).
 - Demais cores da paleta só em detalhes. A cor do mês (laranja no Dezembro Laranja) entra como acento forte: palavra gigante, números, botão.
 - **Texturas** liberadas (papel, grão, risografia, meio-tom), sempre leves e nunca somadas a outro efeito de destaque.
 - Logo colorida no claro; branca sobre o bloco de cor ou foto escura. **Sem barra de rodapé**: logo solto, marcador de página leve em Poppins e linha de batimento na cor de detalhe.
@@ -204,7 +204,7 @@ Antes de montar, escreva o plano em 4 linhas: cor (4 a 6 hex), tipografia (códi
 ## O que o cliente valoriza (dezembro de 2026)
 1. A capa é o principal elemento. Capa simples derruba o post inteiro.
 2. Personalidade vem do jogo real entre texto e imagem: o objeto passa na frente e atrás das letras.
-3. Fundo claro e sólido, com blocos de cor chapados da logo mudando de lugar (sem degradê e sem fundo escuro, ver Sistema aprovado).
+3. Fundo claro e sólido, com formas de cor arredondadas ou orgânicas da logo mudando de lugar (folha, onda, contorno com um canto arredondado) (sem degradê e sem fundo escuro, ver Sistema aprovado).
 4. Profundidade em três planos e máscaras com duotone.
 5. Diagramação profissional: grade firme, assimetria intencional, hierarquia clara. Foi a maior crítica.
 6. As imagens geradas foram aprovadas; o problema era a composição.
