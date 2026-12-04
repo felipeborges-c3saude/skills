@@ -27,17 +27,48 @@ Em dezembro de 2026 as peças ficaram genéricas e idênticas. Não repita:
 4. Um carrossel aprovado virou molde para todos. Aprovação vale para a peça, não para o sistema inteiro.
 5. Imagens repetidas: a imagem da capa reaparecendo no miolo e a mesma imagem em carrosséis diferentes.
 
-## Réguas de qualidade
-- **Carrossel "protetor solar também é ferramenta de trabalho"** (Dezembro Laranja): régua de miolo, acabamento e diagramação.
-- **D01 V3 Dezembro Laranja** (palavra gigante + fita 3D + capacete, fundo pêssego): régua de capa.
-- Também aprovados: fundo de Teams de Janeiro Branco ("TOP") e o conceito do óculos de sol com fita.
-- Rejeitados: posts genéricos sem identidade, objeto isolado sem conceito, imagem fraca (relógio de sol), texto coberto por imagem.
+## Sistema aprovado (dezembro de 2026)
+Consolidado em 04/12/2026 depois de D02, D01 V5 e D03 V2. É régua de **nível**, não molde: cada carrossel novo tem linguagem própria (fonte do cardápio, cor de campo, dispositivo, imagens), mas entrega o mesmo impacto.
+
+### Réguas
+| Peça | O que ela ensina |
+| --- | --- |
+| **D01 V5** Dezembro Laranja (Figma, página "Feed · D01", artboards V5) | Fundo claro sólido, blocos chapados verde-água mudando de lugar, imagens P&B e 3D dramáticas, Bebas Neue + Allura, laranja como acento |
+| **D03 V2** Gente nova (Figma, página "Feed · D03", artboards V2) | Fundo papel com textura leve, blocos roxos, Unbounded + Allura, página full tela, jogos de palavras (eco vazado, vazado atravessado, manuscrita cruzando, sílabas) |
+| **D02** Acidentes de trabalho | Impacto e variedade de página (o fundo escuro dele **não** vale para as próximas) |
+| Carrossel "protetor solar também é ferramenta de trabalho" | Acabamento e diagramação de miolo |
+| Página "Moldes" no Figma | Repertório de jogos de palavras e estruturas de página aprovadas, para consulta |
+
+Rejeitados e por quê: D01 V1 (creme + serifa + anel: fraco, sem impacto), D01 V3 (escurecido), D01 V4 (degradê), os 15 esboços rasos de 03/12 (sem personalidade), posts genéricos, objeto isolado sem conceito, texto coberto por imagem.
+
+### Leveza e cor
+- **Fundo claro e sólido** (cinza-claro #F4F6F8, branco ou papel #F5F3EE) para o carrossel inteiro. **Sem degradê** de fundo e **sem fundo escuro** ou cor agressiva.
+- **Blocos de cor chapados** nas primárias da logo (verde-água #009291 e roxo #60378D): círculo atrás do objeto, faixa na base, coluna lateral, bloco com canto arredondado, foto com canto arredondado. Um por página, mudando de lugar.
+- Demais cores da paleta só em detalhes. A cor do mês (laranja no Dezembro Laranja) entra como acento forte: palavra gigante, números, botão.
+- **Texturas** liberadas (papel, grão, risografia, meio-tom), sempre leves e nunca somadas a outro efeito de destaque.
+- Logo colorida no claro; branca sobre o bloco de cor ou foto escura. **Sem barra de rodapé**: logo solto, marcador de página leve em Poppins e linha de batimento na cor de detalhe.
+
+### Impacto (o que não pode faltar)
+- **Imagens fortes**: fotos P&B dramáticas (luz dura, alto contraste) e objetos 3D com acabamento de estúdio. Gere imagem nova para cada página.
+- **Capa como gancho**: palavra gigante + objeto ou kit 3D que atravessa as letras. Quando enriquecer, componha o objeto principal com outros itens da cena (capacete + touca + óculos + protetor; capacete + crachá + luvas + colete).
+- **Pelo menos 1 página full tela** por carrossel (foto sangrando a página inteira, com fade para o fundo só onde entra o texto). Também vale para algumas artes únicas.
+- **Pelo menos 2 jogos de palavras diferentes** por carrossel, nunca o mesmo em páginas seguidas:
+  | Jogo | Exemplo aprovado |
+  | --- | --- |
+  | Palavra gigante vazada (só contorno) atravessada por objeto | FAP + manômetro (D02) · SUSTO + mão de pare (D03 V2) · 01 vazado sobre a foto (D03 V2) |
+  | Manuscrita cruzando o título | "por trás do total" (D02) · "antes de tudo," sobre EXAME (D03 V2) · "e registrado" sobre EPI CERTO |
+  | Título em camadas / eco vazado | eco verde-água atrás de "1º DIA" (D03 V2) |
+  | Palavra quebrada em sílabas | INTE / GRA / ÇÃO (D03) |
+  | Número em destaque com escala absurda | 834.048 em 3D (D02) · 263 MIL (D01 V5) |
+  | Objeto substitui ou divide a palavra | sol 3D entre 10H e 16H (D01 V5) |
+  | Objeto atravessa a palavra cheia | capacete na frente de PELE (D01 V5) · kit na frente de 1º DIA (D03) |
+- **Uma estrutura diferente por página** (confira as 6 miniaturas lado a lado antes de entregar). Estruturas aprovadas: palavra gigante + objeto (capa) · foto full tela + número · tipografia em diagonal + objeto · lista + recorte grande na lateral · errado/certo com 2 fotos · mosaico 2×2 com chips · palavra vazada gigante + objeto atravessando · fecho com pessoa recortada + botão + contato.
 
 Toda peça nova é comparada lado a lado com a régua do seu tipo. A régua mostra o nível, não o molde.
 
 ## Fluxo do mês
 1. **Pauta + grid do mês.** Antes de produzir, entregue a PAUTA CRIATIVA (data, tema, conceito, ideia tipográfica, código de composição, título, prompt de imagem, legenda e hashtags) e o **grid do mês**: a matriz (seção Matriz do mês) e um esboço em miniatura de todas as peças lado a lado, na ordem do feed, junto com as últimas publicações. O cliente aprova o lote e o grid antes da produção.
-2. **3 esboços de capa por post.** Para cada post, apresente 3 esboços rápidos de capa com ideias tipográficas e protagonistas diferentes (não 3 variações da mesma ideia). Indique o recomendado. Só produza depois da escolha.
+2. **Uma peça por vez, com acabamento final.** Nada de lotes de esboços rasos (o lote de 15 esboços foi reprovado). Entregue o carrossel completo no nível das réguas; se quiser oferecer um caminho alternativo, ele também vai com acabamento final. Ajustes do cliente viram versão nova em artboard novo, com comparação lado a lado.
 3. **Produção.** Imagens novas para cada peça e cada slide. Montagem no board do mês, um artboard por peça. Nunca substitua uma versão: variação vai para artboard novo.
 4. **Crítica.** Rode `c3-critica-visual` em cada peça e no grid do mês. Corrija o que ela apontar.
 5. **Registro.** Atualize o Diário de Composições.
@@ -179,16 +210,6 @@ Antes de montar, escreva o plano em 4 linhas: cor (4 a 6 hex), tipografia (códi
 6. As imagens geradas foram aprovadas; o problema era a composição.
 7. Se ele não gosta da versão nova, volte à anterior aprovada.
 
-### Aprendizados do D02 aprovado (03/12/2026)
-- O carrossel D02 (Dezembro, acidentes de trabalho, fundo escuro, Bebas Neue + Allura) é **régua de nível, não molde**: o que vale copiar é a variedade, não o visual. Os próximos carrosséis têm linguagem própria.
-- O que o cliente aprovou: identidade fixa (fundo, fontes, linha de batimento, marca d'água) e um esqueleto claramente diferente em cada página. Antes de entregar, confira as 6 miniaturas lado a lado.
-- **Sem barra de rodapé.** Logo solto: branca em fundo escuro, colorida em fundo claro.
-- **Cores com liberdade**: pode brincar com a paleta (verde-escuro #014E50, verde-água #009293, turquesa #00B7A9, roxo #8331B4, branco), inclusive fundos escuros, desde que a escolha faça sentido para o tema.
-- **Fundo (04/12/2026):** evite degradês e fundos muito escuros. O cliente prefere fundo claro e sólido (cinza-claro #F4F6F8 ou branco), com campos de cor chapados nas cores primárias da logo (verde-água #009291 e roxo #60378D): círculo atrás do objeto, faixa na base, coluna lateral ou bloco com canto arredondado, mudando de lugar a cada página. Logo colorida no claro, branca sobre o campo de cor. O laranja (ou a cor do mês) entra como acento forte no título gigante, nos números e no botão. As demais cores da paleta só em detalhes.
-- **Texturas (04/12/2026):** liberadas para explorar: papel, grão, risografia, meio-tom. Sempre leves (opacidade baixa), aplicadas no fundo ou no campo de cor, e nunca somadas a outro efeito de destaque na mesma página. Régua aprovada: D01 V5 (fundo claro sólido, campos verde-água chapados, imagens P&B e 3D, Bebas Neue + Allura).
-- **Imagem full tela e jogos de palavras (04/12/2026):** em algumas artes únicas e em pelo menos uma página de cada carrossel, use uma foto sangrando a página inteira (com fade para o fundo só onde entra o texto). Todo carrossel precisa de "jogos" com as palavras do título, como no D02: palavra gigante vazada (só contorno) atravessada por um objeto (FAP + manômetro), manuscrita cruzando o título ("por trás do total"), número em destaque, título em camadas (eco vazado deslocado atrás da palavra cheia), palavra quebrada em sílabas. Pelo menos dois jogos diferentes por carrossel, nunca o mesmo em páginas seguidas.
-- **Nível do D02 sem o escuro:** o que o cliente aprovou no D02 foi o impacto (imagens dramáticas em P&B e 3D, título gigante que interage com o objeto, layout diferente em cada página), não o fundo escuro.
-- **Capa como gancho**: quando ajudar, componha o objeto principal com outros elementos da mesma cena (ex.: capacete + luvas + prancheta + óculos) para a capa ficar mais rica e completa. É uma possibilidade, não uma regra fixa.
 
 ## Nunca
 - Copiar o sistema de uma peça aprovada para outro tema.
