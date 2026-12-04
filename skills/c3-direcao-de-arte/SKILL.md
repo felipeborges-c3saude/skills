@@ -184,6 +184,8 @@ Antes de montar, escreva o plano em 4 linhas: cor (4 a 6 hex), tipografia (códi
 - O que o cliente aprovou: identidade fixa (fundo, fontes, linha de batimento, marca d'água) e um esqueleto claramente diferente em cada página. Antes de entregar, confira as 6 miniaturas lado a lado.
 - **Sem barra de rodapé.** Logo solto: branca em fundo escuro, colorida em fundo claro.
 - **Cores com liberdade**: pode brincar com a paleta (verde-escuro #014E50, verde-água #009293, turquesa #00B7A9, roxo #8331B4, branco), inclusive fundos escuros, desde que a escolha faça sentido para o tema.
+- **Fundo (04/12/2026):** evite degradês e fundos muito escuros. O cliente prefere fundo claro e sólido (cinza-claro #F4F6F8 ou branco), com campos de cor chapados nas cores primárias da logo (verde-água #009291 e roxo #60378D): círculo atrás do objeto, faixa na base, coluna lateral ou bloco com canto arredondado, mudando de lugar a cada página. Logo colorida no claro, branca sobre o campo de cor. O laranja (ou a cor do mês) entra como acento forte no título gigante, nos números e no botão. As demais cores da paleta só em detalhes.
+- **Nível do D02 sem o escuro:** o que o cliente aprovou no D02 foi o impacto (imagens dramáticas em P&B e 3D, título gigante que interage com o objeto, layout diferente em cada página), não o fundo escuro.
 - **Capa como gancho**: quando ajudar, componha o objeto principal com outros elementos da mesma cena (ex.: capacete + luvas + prancheta + óculos) para a capa ficar mais rica e completa. É uma possibilidade, não uma regra fixa.
 
 ## Nunca

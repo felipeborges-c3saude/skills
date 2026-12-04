@@ -29,6 +29,7 @@ Para cada teste, escreva passa ou não passa e a evidência visual em uma frase 
 Antes da produção, aplique os testes 2 e 7 ao grid inteiro: o mês parece uma coleção com variedade, ou várias peças com o mesmo esqueleto? Aponte os pares parecidos demais e qual peça deve mudar e em qual eixo.
 
 ## Sinais de genérico
+- Fundo em degradê ou fundo muito escuro (o cliente pediu fundo claro e sólido com campos de cor chapados da logo).
 - Barra ou pílula de rodapé (o cliente pediu para tirar; use o logo solto, branco no escuro e colorido no claro).
 - Carrossel novo copiando o visual do D02 aprovado em vez de criar linguagem própria.
 - Mesmo esqueleto da peça anterior com outra fonte ou outra cor.
@@ -48,7 +49,7 @@ Antes da produção, aplique os testes 2 e 7 ao grid inteiro: o mês parece uma 
 | Composição minimalista com objeto 3D à direita no fundo de Teams | Teams Janeiro Branco |
 | Fundo pêssego em degradê com pontilhado e texto vertical na capa | D01 V3 |
 | Manter uma versão anterior aprovada em vez da mais nova | D02 (ficou na V2) |
-| Fundo escuro em um carrossel inteiro, com páginas de esqueletos diferentes | D02 acidentes (03/12/2026) |
+| Fundo escuro em um carrossel inteiro, com páginas de esqueletos diferentes (só o D02 já aprovado; nas próximas, fundo claro) | D02 acidentes (03/12/2026) |
 | Capa com o objeto principal composto com outros itens da mesma cena | Regra do cliente (03/12/2026) |
 
 Acrescente uma linha sempre que o cliente aprovar algo que contraria uma regra geral.
