@@ -204,7 +204,7 @@ Antes de montar, escreva o plano em 4 linhas: cor (4 a 6 hex), tipografia (códi
 ## O que o cliente valoriza (dezembro de 2026)
 1. A capa é o principal elemento. Capa simples derruba o post inteiro.
 2. Personalidade vem do jogo real entre texto e imagem: o objeto passa na frente e atrás das letras.
-3. Variar a cor de fundo entre as cores da marca ao longo do mês; evitar sequência toda branca.
+3. Fundo claro e sólido, com blocos de cor chapados da logo mudando de lugar (sem degradê e sem fundo escuro, ver Sistema aprovado).
 4. Profundidade em três planos e máscaras com duotone.
 5. Diagramação profissional: grade firme, assimetria intencional, hierarquia clara. Foi a maior crítica.
 6. As imagens geradas foram aprovadas; o problema era a composição.
