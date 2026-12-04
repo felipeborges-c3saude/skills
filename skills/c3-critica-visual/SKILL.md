@@ -29,6 +29,7 @@ Para cada teste, escreva passa ou não passa e a evidência visual em uma frase 
 Antes da produção, aplique os testes 2 e 7 ao grid inteiro: o mês parece uma coleção com variedade, ou várias peças com o mesmo esqueleto? Aponte os pares parecidos demais e qual peça deve mudar e em qual eixo.
 
 ## Sinais de genérico
+- Carrossel sem nenhum jogo de palavra no título (vazado atravessado, manuscrita cruzando, camadas, sílabas) ou sem nenhuma página com imagem full tela.
 - Fundo em degradê ou fundo muito escuro (o cliente pediu fundo claro e sólido com campos de cor chapados da logo).
 - Barra ou pílula de rodapé (o cliente pediu para tirar; use o logo solto, branco no escuro e colorido no claro).
 - Carrossel novo copiando o visual do D02 aprovado em vez de criar linguagem própria.
