@@ -66,6 +66,9 @@ Rejeitados e por quê: D01 V1 (creme + serifa + anel: fraco, sem impacto), D01 V
 
 Toda peça nova é comparada lado a lado com a régua do seu tipo. A régua mostra o nível, não o molde.
 
+## Documento oficial das postagens (manda na peça)
+O documento do mês enviado pelo cliente (ex.: "Direção de arte C3 · dezembro de 2026") é a fonte de cada peça. Antes de criar, abra a ficha da peça e siga: tipo e número de páginas, medida e exportação (ex.: 1080×1440), textos que "entram como estão", fonte no rodapé, cor líder, fundo, mascote, composição/dispositivo indicado, "Evitar" e "Cuidados". Itens [PRECISA] bloqueiam a peça. Se uma regra do documento conflitar com este método (fontes, por exemplo), pergunte ao cliente antes; não escolha sozinho.
+
 ## Fluxo do mês
 1. **Pauta + grid do mês.** Antes de produzir, entregue a PAUTA CRIATIVA (data, tema, conceito, ideia tipográfica, código de composição, título, prompt de imagem, legenda e hashtags) e o **grid do mês**: a matriz (seção Matriz do mês) e um esboço em miniatura de todas as peças lado a lado, na ordem do feed, junto com as últimas publicações. O cliente aprova o lote e o grid antes da produção.
 2. **Uma peça por vez, com acabamento final.** Nada de lotes de esboços rasos (o lote de 15 esboços foi reprovado). Entregue o carrossel completo no nível das réguas; se quiser oferecer um caminho alternativo, ele também vai com acabamento final. Ajustes do cliente viram versão nova em artboard novo, com comparação lado a lado.
@@ -180,7 +183,7 @@ Máscaras: letra, arco, círculo ou forma orgânica, uma por peça, com duotone 
 - Para temas importantes, gere 2 opções.
 
 ### 8. Carrossel em três camadas
-**Moldura C3 (fixa):** grade e margem de 84 px, rodapé leve com linha de batimento na cor do tema e logo solto (sem barra ou pílula de rodapé: logo branca em fundo escuro, logo colorida em fundo claro), marca d'água do logo cinza a 7–10%, um fundo para o carrossel inteiro, última página com "SOLICITE SUA PROPOSTA" e Kaylane Ferraz · (11) 97580-6398 (WhatsApp).
+**Moldura C3 (fixa):** grade e margem de 84 px, rodapé leve com linha de batimento na cor do tema e logo solto (sem barra ou pílula de rodapé: logo branca em fundo escuro, logo colorida em fundo claro), marca d'água do logo cinza a 7–10%, um fundo para o carrossel inteiro, última página com o botão "SOLICITE SUA PROPOSTA" quando o documento oficial do mês pedir. **Nunca** colocar nome ou telefone comercial (Kaylane / WhatsApp) na arte (cliente, 07/12/2026).
 
 **Dispositivo (próprio de cada carrossel):** um elemento que só aquele tema tem e que atravessa todas as páginas, mudando um pouco a cada uma: objeto que se move entre páginas, forma que cresce, contagem visível, porta que se abre, linha do tempo. Dois carrosséis da mesma quinzena não usam o mesmo tipo de dispositivo.
 

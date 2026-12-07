@@ -24,7 +24,7 @@ Marque cada item. Qualquer "não" vira correção.
 - [ ] 6 miniaturas lado a lado: nenhuma página repete a estrutura da anterior.
 - [ ] Imagens novas, fortes (P&B dramático ou 3D de estúdio), nenhuma repetida da capa nem de outro carrossel.
 - [ ] Nível comparável a D01 V5 e D03 V2 lado a lado, sem ser cópia do visual deles.
-- [ ] Afirmações técnicas e legais com fonte; contato da Kaylane correto no fecho.
+- [ ] Afirmações técnicas e legais com fonte; nenhum nome ou telefone comercial na arte (cliente, 07/12/2026).
 
 ## Os 8 testes
 Para cada teste, escreva passa ou não passa e a evidência visual em uma frase (o que você viu e onde).
