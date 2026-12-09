@@ -72,11 +72,11 @@ Uma peça aprovada vale pelo **motivo** de ter funcionado, não pelo layout. Ant
 
 | Peça | Por que funcionou (o DNA) | O que NÃO levar para outra peça |
 | --- | --- | --- |
+| **Carrossel "protetor solar também é ferramenta de trabalho" (RÉGUA PRINCIPAL, cliente 09/12/2026)** | Cada lâmina transforma a frase em imagem literal: a pessoa segura o objeto do título (capa), o protetor "tem lugar fixo" no cinto ao lado do martelo, a mão aplica o protetor ao lado da lista do kit. Número gigante é a informação (30%). Um fundo, uma cor de acento, linha de batimento atravessando as lâminas como fio, estrutura própria em cada lâmina, apoio legível. Imagem: `qualidade/regua_principal_protetor_solar.png`. | O laranja, o círculo de cor, o título em 3 camadas como fórmula, o protetor |
 | **D01 V5** "Leia a sua pele" | O objeto de trabalho se funde com a palavra-tema (capacete com protetor de nuca atravessando PELE). Cada lâmina tem um número ou palavra que **é** a informação (263 MIL; o sol 3D entre 10H e 16H). Um único bloco de cor muda de lugar a cada lâmina. | Bebas + laranja, o bloco verde-água, o capacete |
 | **D02 V2** Acidentes | O dado vira objeto (834.048 em 3D). Cada lâmina tem uma foto P&B dramática própria, que mostra o assunto daquela frase. A palavra técnica ganha corpo (FAP vazado com o manômetro atravessando). | Fundo escuro, neon, o número em 3D |
 | **D03 V2** Gente nova | Um jogo de palavras diferente em cada lâmina: kit de EPI atravessando 1º DIA, INTE/GRA/ÇÃO com a pessoa no vão, SUSTO vazado com a luva de pare. A página full tela respira entre lâminas densas. | Unbounded, roxo, papel, o kit |
 | **D04 V1** (04/12, lâminas que o cliente apontou como melhor diagramadas) | **A imagem é escolhida pela frase da lâmina:** 6X1 riscado vira 5X2 com os cubos; o relógio cruza 44H → 42H → 40H; o envelope de pagamento ao lado de SALÁRIO "não diminui"; a pessoa sobreposta ao 15/01 vazado; o 2 gigante sobre a foto de pai e filha na folga. | O relógio, o envelope, os cubos |
-| Carrossel "protetor solar também é ferramenta de trabalho" | Acabamento: apoio legível, coluna estreita, protagonista grande sangrando pela borda, uma cor de acento forte. | O círculo de cor, o título em 3 camadas como fórmula |
 | Teams Dezembro V7 | Arte compacta num bloco do canto, Allura fina, centro livre para a pessoa. | O óculos com a fita |
 
 **A lição comum:** em toda peça aprovada, texto e imagem contam a mesma coisa e se tocam. Se a frase muda, a imagem e o jogo de palavras precisam ser escolhidos de novo.
