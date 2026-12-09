@@ -85,8 +85,20 @@ Uma peça aprovada vale pelo **motivo** de ter funcionado, não pelo layout. Ant
 
 Acrescente uma linha nesta tabela sempre que o cliente aprovar uma peça, com o DNA em até 3 frases.
 
-## Documento oficial das postagens (manda na peça)
-O documento do mês enviado pelo cliente (ex.: "Direção de arte C3 · dezembro de 2026") é a fonte de cada peça. Antes de criar, abra a ficha da peça e siga: tipo e número de páginas, medida e exportação (ex.: 1080×1440), textos que "entram como estão", fonte no rodapé, cor líder, fundo, mascote, composição/dispositivo indicado, "Evitar" e "Cuidados". Itens [PRECISA] bloqueiam a peça. Se uma regra do documento conflitar com este método (fontes, por exemplo), pergunte ao cliente antes; não escolha sozinho.
+## Briefing do mês (a entrada de toda peça)
+O cliente manda o mês num documento padrão ("Direção de arte C3 · <mês> de <ano>", HTML com calendário, ordem de produção, regras gerais e uma ficha por peça). **O texto vem pronto e fechado. O nosso trabalho é criação, diagramação e acabamento** (cliente, 09/12/2026).
+
+**Travado (entra exatamente como está):** título, apoio e fonte de rodapé de cada página; datas, números e nomes; número de páginas, tipo, medida e exportação; hook, CTA, texto do LinkedIn e legenda do Instagram (vão para o .txt, não para a arte). Pode quebrar linhas e hierarquizar; não pode reescrever, cortar, resumir nem acrescentar texto na arte.
+
+**Restrição (sempre respeitada):** "Evitar" e "Cuidados" de cada página e da ficha, itens [PRECISA] (bloqueiam a peça até o cliente responder), "imagem gerada nunca representa equipe, cliente ou estrutura da C3", nada essencial nos 45 px do topo e da base, sem contato comercial na arte, regras gerais da ficha (sem vermelho, camadas editáveis).
+
+**Ponto de partida, não layout:** conceito, composição, hierarquia, cor líder, fundo, elemento de assinatura, referência (R1, R6…), "Imagem (tipográfica/banco/higgsfield)", enquadramento e prompt sugeridos. Composição e fontes são livres para diagramar melhor (cliente, 07/12/2026). Use a sugestão quando ela render uma lâmina no nível do DNA; quando seguida ao pé da letra der uma lâmina fraca (ex.: os "sete blocos" da D04 viraram pílulas de aplicativo na versão pelo documento), mantenha a ideia e resolva com outra composição.
+
+**Do briefing ao roteiro de lâminas.** Cada "Página N" da ficha vira uma linha do roteiro:
+`P<n> · <título travado> / <apoio travado> / <fonte> → imagem que conta essa frase → jogo de palavras ou interação → estrutura (diferente da anterior) → Evitar da página conferido`
+Escreva o roteiro inteiro antes de abrir o Figma. Ele é o que a trava de nível confere no teste 10.
+
+**Piloto do mês:** as regras gerais pedem capa e uma página de miolo em tamanho real antes de produzir em lote. Faça isso só na primeira peça do mês; depois, as sessões em paralelo seguem sem parar para aprovação.
 
 ## Fluxo do mês
 1. **Pauta + grid do mês.** Antes de produzir, entregue a PAUTA CRIATIVA (data, tema, conceito, ideia tipográfica, código de composição, título, prompt de imagem, legenda e hashtags) e o **grid do mês**: a matriz (seção Matriz do mês) e um esboço em miniatura de todas as peças lado a lado, na ordem do feed, junto com as últimas publicações. O cliente aprova o lote e o grid antes da produção.
@@ -101,7 +113,7 @@ O documento do mês enviado pelo cliente (ex.: "Direção de arte C3 · dezembro
 A qualidade cai quando uma conversa só produz o mês inteiro (D02 a D12 de uma vez em 07/12/2026: tudo saiu com "cara de IA") ou quando uma peça aprovada é adaptada colando texto novo no layout (D04 V3). Por isso:
 
 1. **Uma peça = uma sessão.** Depois da pauta aprovada, cada post é produzido numa sessão própria, e várias sessões rodam ao mesmo tempo. A escala vem do paralelismo, não de fazer muitas peças na mesma conversa.
-2. **Pacote de briefing de cada sessão:** a ficha da peça no documento oficial do mês (texto exato), a linha da pauta, o DNA das peças aprovadas (seção acima), as capas das peças vizinhas no grid (para não repetir eixo) e a lista de imagens já usadas no mês. Nada além disso: a sessão não vê as outras peças inteiras, para não copiar.
+2. **Pacote de briefing de cada sessão:** a ficha da peça no briefing do mês (seção Briefing do mês: textos travados, Evitar e Cuidados), a linha da pauta, o DNA das peças aprovadas (seção acima), as capas das peças vizinhas no grid (para não repetir eixo) e a lista de imagens já usadas no mês. Nada além disso: a sessão não vê as outras peças inteiras, para não copiar.
 3. **Roteiro de lâminas antes do Figma.** Para cada lâmina, uma linha: `frase da lâmina → imagem que conta a mesma coisa → jogo de palavras ou interação → estrutura (diferente da anterior)`. Se a imagem não serve para aquela frase, ela não entra, mesmo que já exista.
 4. **Adaptar texto novo a uma peça aprovada é refazer o roteiro.** Nunca cole o texto novo no layout antigo. Mantenha o DNA, refaça frase → imagem → jogo lâmina por lâmina e reaproveite uma imagem só se ela ainda conta a nova frase.
 5. **Várias versões da mesma peça? Monte a melhor de cada lâmina.** Antes de fechar, ponha todas as versões lado a lado, lâmina por lâmina, e escolha a melhor de cada uma (tabela do teste 9 da crítica). A final pode juntar lâminas de versões diferentes, desde que fique com uma fonte de título e um fundo só. Uma versão nova nunca pode ter lâmina pior que uma anterior.
