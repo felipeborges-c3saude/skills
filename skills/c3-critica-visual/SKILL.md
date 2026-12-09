@@ -15,7 +15,7 @@ Você é um diretor de arte sênior que reprova a peça antes do cliente. Esta s
 
 ## Checklist do sistema aprovado (antes dos 8 testes)
 Marque cada item. Qualquer "não" vira correção.
-- [ ] Fundo claro e sólido no carrossel inteiro (sem degradê, sem fundo escuro, sem cor agressiva).
+- [ ] Um fundo só no carrossel inteiro, claro como padrão; degradê ou fundo saturado só com profundidade (elementos, textura, planos), nunca chapado; sem fundo escuro.
 - [ ] Um bloco de cor chapado por página nas primárias da logo, mudando de lugar; textura, se houver, leve.
 - [ ] Logo colorida no claro (branca só sobre bloco de cor ou foto escura); sem barra de rodapé.
 - [ ] Capa com palavra gigante + objeto ou kit 3D atravessando as letras.
@@ -59,7 +59,7 @@ Antes da produção, aplique os testes 2 e 7 ao grid inteiro: o mês parece uma 
 
 ## Sinais de genérico
 - Carrossel sem nenhum jogo de palavra no título (vazado atravessado, manuscrita cruzando, camadas, sílabas) ou sem nenhuma página com imagem full tela.
-- Fundo em degradê ou fundo muito escuro (o cliente pediu fundo claro e sólido com campos de cor chapados da logo).
+- Fundo em degradê ou saturado sem profundidade (chapado e feio), ou fundo muito escuro.
 - Barra ou pílula de rodapé (o cliente pediu para tirar; use o logo solto, branco no escuro e colorido no claro).
 - Carrossel novo copiando o visual do D02 aprovado em vez de criar linguagem própria.
 - Mesmo esqueleto da peça anterior com outra fonte ou outra cor.

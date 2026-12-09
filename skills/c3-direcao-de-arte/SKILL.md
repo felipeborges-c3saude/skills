@@ -43,7 +43,9 @@ Consolidado em 04/12/2026 depois de D02, D01 V5 e D03 V2. É régua de **nível*
 Rejeitados e por quê: D01 V1 (creme + serifa + anel: fraco, sem impacto), D01 V3 (escurecido), D01 V4 (degradê), os 15 esboços rasos de 03/12 (sem personalidade), posts genéricos, objeto isolado sem conceito, texto coberto por imagem.
 
 ### Leveza e cor
-- **Fundo claro e sólido** (cinza-claro #F4F6F8, branco ou papel #F5F3EE) para o carrossel inteiro. **Sem degradê** de fundo e **sem fundo escuro** ou cor agressiva.
+- **Fundo claro como padrão** (#F7F7FC do briefing, cinza-claro, branco ou papel) e um fundo só para o carrossel inteiro. **Degradê e fundo saturado liberados quando têm profundidade** (elementos, textura, planos; referência "lugar de mulher"), nunca chapado e feio (cliente, 07/12 e 09/12/2026). Sem fundo escuro, salvo exceção aprovada.
+- **Paleta (cliente, 09/12/2026):** a do briefing do mês, que bate com a logo: roxo #60378D, verde-água #009291, #4A9595, #4B62A9, #7971B2, #333467 e fundo #F7F7FC. As primárias da logo lideram; a cor do mês entra como acento.
+- **Fontes (cliente, 09/12/2026):** o cardápio F01 a F12 no título, Poppins no apoio e Allura como manuscrita, mesmo quando o briefing citar Aptos, Montserrat e Caveat.
 - **Formas de cor arredondadas ou orgânicas** nas primárias da logo (verde-água #009291 e roxo #60378D), aprovadas pelo cliente em 04/12/2026 (referência dele + D05). Bloco reto e chapado vira exceção. Repertório: **folha** (dois cantos grandes em diagonal, os outros pequenos, com cópia mais clara deslocada atrás), **onda** em traço grosso com degradê da própria cor (escuro → claro, serve de fio do carrossel), **contorno fino com um canto arredondado**, **botão circular com ›**, faixa de base só com o canto superior esquerdo grande, foto com canto arredondado ou máscara em folha. Uma forma protagonista por página, mudando de lugar. A forma não substitui o jogo de palavras nem a imagem com conceito (D06 a D12 V1 foram reprovados por blocos quadrados, sem jogo de palavras e com imagem sem sentido, como canecas no fim de ano).
 - Demais cores da paleta só em detalhes. A cor do mês (laranja no Dezembro Laranja) entra como acento forte: palavra gigante, números, botão.
 - **Texturas** liberadas (papel, grão, risografia, meio-tom), sempre leves e nunca somadas a outro efeito de destaque.
@@ -173,7 +175,7 @@ Os adjetivos têm significado fixo. Use estes verbos ao ajustar e ao receber fee
 | Padrão | até 7 | ≈ 3× | 1 efeito de destaque (máscara OU mosaico OU cards) |
 | Ousado | até 8 | 4× ou mais, palavra cortada pela borda | 1 efeito de destaque + objeto que cruza o texto |
 
-- **Mais ousado:** aumentar o contraste de escala, aproximar a câmera, cortar pela borda, fazer o objeto cruzar o texto. Nunca acrescentar efeito, degradê, brilho ou elemento novo.
+- **Mais ousado:** aumentar o contraste de escala, aproximar a câmera, cortar pela borda, fazer o objeto cruzar o texto. Nunca acrescentar efeito, brilho ou elemento novo (exceção: glow no título da capa).
 - **Mais contido:** tirar um elemento, voltar a 2 pesos, aumentar o respiro.
 - **Destilar:** manter só conceito, título, protagonista e assinatura C3.
 - **Realinhar:** corrigir grade, margens e alinhamentos sem mudar mais nada.
@@ -251,7 +253,7 @@ Antes de montar, escreva o plano em 4 linhas: cor (4 a 6 hex), tipografia (códi
 ## O que o cliente valoriza (dezembro de 2026)
 1. A capa é o principal elemento. Capa simples derruba o post inteiro.
 2. Personalidade vem do jogo real entre texto e imagem: o objeto passa na frente e atrás das letras.
-3. Fundo claro e sólido, com formas de cor arredondadas ou orgânicas da logo mudando de lugar (folha, onda, contorno com um canto arredondado) (sem degradê e sem fundo escuro, ver Sistema aprovado).
+3. Fundo claro como padrão, com formas de cor arredondadas ou orgânicas da logo mudando de lugar; degradê ou fundo saturado só com profundidade (ver Leveza e cor).
 4. Profundidade em três planos e máscaras com duotone.
 5. Diagramação profissional: grade firme, assimetria intencional, hierarquia clara. Foi a maior crítica.
 6. As imagens geradas foram aprovadas; o problema era a composição.
