@@ -69,6 +69,7 @@ Antes da produção, aplique os testes 2 e 7 ao grid inteiro: o mês parece uma 
 - Uma palavra destacada em cor em toda peça.
 - Blocos de cor retos e quadrados como forma principal (o padrão é folha, onda, contorno com um canto arredondado ou botão circular).
 - Carrossel sem pelo menos 2 jogos de palavras, ou imagem que não conversa com o tema (canecas num post de fim de ano de SST).
+- "Sol falso": círculo de cor chapado fingindo ser sol atrás da pessoa ou do objeto (cliente, 09/12). Sol só crível: luz, brilho real ou foto.
 - Clichês: estetoscópio com coração, aperto de mão de banco, lâmpada, globo, cadeado, texto sobre rosto, ícone 3D sem conceito, tudo centralizado.
 
 ## Exceções aprovadas (não apontar)
@@ -84,6 +85,8 @@ Antes da produção, aplique os testes 2 e 7 ao grid inteiro: o mês parece uma 
 | Fade da foto para o fundo onde entra o texto, na página full tela (não conta como degradê de fundo) | D03 V2 (04/12/2026) |
 | Kit 3D com item fora da paleta (colete neon) quando faz parte da cena real | D03 V2 (04/12/2026) |
 | Capa com o objeto principal composto com outros itens da mesma cena | Regra do cliente (03/12/2026) |
+
+| Glow no título da capa (um só, como acabamento do título, não somado a outro efeito de destaque) | Cliente, 09/12/2026, sobre a régua principal |
 
 Acrescente uma linha sempre que o cliente aprovar algo que contraria uma regra geral.
 
