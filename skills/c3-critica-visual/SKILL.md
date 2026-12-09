@@ -51,6 +51,7 @@ Os 8 testes conferem regras. A trava confere **nível**: a peça não pode ficar
     - 3 ou mais lâminas com o mesmo esqueleto (ex.: título no topo à esquerda + imagem no canto inferior direito);
     - capa com fonte de título ou fundo diferente do miolo;
     - linguagem de aplicativo: pílulas de dia da semana, bolinhas numeradas, ícones finos em círculos, pontinhos de progresso, cartões de interface (o "visual de IA" reprovado em 07/12).
+**Capa (vale dobrado):** compare só com a capa da régua principal (protetor solar), nunca com as capas de D01 a D04, que o cliente não aprovou como referência de capa. Confira glow ou luz no título, nenhuma forma de cor fingindo ser objeto (sol falso), recorte sem halo, sombra de contato, kerning. Qualquer falha na capa bloqueia, mesmo com o miolo bom.
 12. **Cópia do DNA errado.** A peça repete a fonte, a cor e o objeto de uma aprovada em outro tema? Não passa: o DNA é o motivo, não o visual.
 
 ## Crítica do grid do mês

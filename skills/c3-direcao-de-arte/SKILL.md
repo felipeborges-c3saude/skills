@@ -79,6 +79,8 @@ Uma peça aprovada vale pelo **motivo** de ter funcionado, não pelo layout. Ant
 | **D04 V1** (04/12, lâminas que o cliente apontou como melhor diagramadas) | **A imagem é escolhida pela frase da lâmina:** 6X1 riscado vira 5X2 com os cubos; o relógio cruza 44H → 42H → 40H; o envelope de pagamento ao lado de SALÁRIO "não diminui"; a pessoa sobreposta ao 15/01 vazado; o 2 gigante sobre a foto de pai e filha na folga. | O relógio, o envelope, os cubos |
 | Teams Dezembro V7 | Arte compacta num bloco do canto, Allura fina, centro livre para a pessoa. | O óculos com a fita |
 
+**Capas (cliente, 09/12/2026):** nas réguas D01 V5, D02 V2, D03 V2 e D04 V1 valem o miolo e as lâminas; as capas delas **não** são referência de capa (o cliente não gosta delas). A referência de capa é a da régua principal, já com as melhorias pedidas: glow no título e nada de forma de cor fingindo ser objeto. A capa recebe a maior parte do esforço da peça: acabamento de detalhe (luz, sombra de contato, recorte limpo, kerning do título) antes de qualquer lâmina do miolo.
+
 **A lição comum:** em toda peça aprovada, texto e imagem contam a mesma coisa e se tocam. Se a frase muda, a imagem e o jogo de palavras precisam ser escolhidos de novo.
 
 **Contraexemplo (D04 V3, publicada em 09/12):** o miolo da V1 recebeu o texto do documento por cima, sem refazer as lâminas. O envelope do salário foi parar em "42 HORAS", o relógio ficou ao lado de DOIS DESCANSOS sem cruzar nada, a pessoa só encosta no 15/12, o apoio ficou perto de 16 px, sobraram vazios mortos e a capa ficou com outra fonte e outro fundo. Comparação: `qualidade/D04_comparacao_V1_x_V3.png` nos arquivos do projeto.
