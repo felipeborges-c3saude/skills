@@ -1,6 +1,6 @@
 ---
 name: c3-critica-visual
-description: Crítica visual da C3 Saúde Ocupacional antes de entregar qualquer peça (feed, carrossel, stories, fundo de Teams) e antes de aprovar o grid do mês. Use depois de montar uma peça ou um lote, ou quando o cliente pedir revisão, para apontar o que está genérico, repetido, exagerado ou mal diagramado. Só avalia e não edita; devolve no máximo 5 correções priorizadas.
+description: Crítica visual e trava de nível da C3 Saúde Ocupacional antes de entregar qualquer peça (feed, carrossel, stories, fundo de Teams) e antes de aprovar o grid do mês. Use depois de montar uma peça ou um lote, ou quando o cliente pedir revisão, para apontar o que está genérico, repetido, exagerado ou mal diagramado. Só avalia e não edita; devolve no máximo 5 correções priorizadas.
 ---
 
 # Crítica visual C3
@@ -26,7 +26,7 @@ Marque cada item. Qualquer "não" vira correção.
 - [ ] Nível comparável a D01 V5 e D03 V2 lado a lado, sem ser cópia do visual deles.
 - [ ] Afirmações técnicas e legais com fonte; nenhum nome ou telefone comercial na arte (cliente, 07/12/2026).
 
-## Os 8 testes
+## Os 8 testes de regra
 Para cada teste, escreva passa ou não passa e a evidência visual em uma frase (o que você viu e onde).
 
 1. **Troca de tema.** Se o tema fosse outro, a peça continuaria servindo trocando só o texto? Se sim, não passa.
@@ -37,6 +37,20 @@ Para cada teste, escreva passa ou não passa e a evidência visual em uma frase 
 6. **Régua técnica.** Margens de 84 px; tudo alinhado a uma coluna ou eixo; nada tampando texto, logo ou botão; áreas livres do formato (feed 1080×1350 com o essencial no quadrado central); título com fonte do cardápio coerente com o tom; Poppins só no apoio; manuscrita Allura fina e sem contorno (ou Yellowtail), uma por peça; mesma fonte de título no carrossel inteiro; contato e datas corretos; afirmação técnica com fonte; kerning e quebras de linha sem palavras soltas. Em fundo de Teams: elementos fixos do projeto, nome e cargo editáveis, centro livre.
 7. **Matriz e repetição.** A peça coincide em mais de 3 dos 7 eixos (interação, protagonista, ponto de vista, massa do texto, fundo, intensidade, voz tipográfica) com outra do mês? Repete protagonista, massa do texto ou voz da peça anterior? **Alguma imagem se repete** (da capa no miolo, entre carrosséis, em relação a peças anteriores)? Em carrossel: layout de miolo repetido em páginas seguidas, fundo trocando a cada página, dispositivo igual ao de outro carrossel?
 8. **Réguas.** Lado a lado com a régua do seu tipo, o acabamento está no mesmo nível? A peça parece uma cópia da régua com outro tema? Se sim, não passa.
+
+## Trava de nível (obrigatória antes de qualquer entrega)
+Os 8 testes conferem regras. A trava confere **nível**: a peça não pode ficar abaixo das aprovadas, nem abaixo de uma versão anterior dela mesma. Qualquer "não passa" aqui bloqueia a entrega; a sessão refaz sozinha (até 2 rodadas) antes de mostrar ao cliente.
+
+9. **Regressão entre versões.** Ponha lado a lado todas as versões da mesma peça (no Figma, as seções e artboards com o mesmo código, ex.: D04 V1, V2, V3) e compare lâmina por lâmina, pelo assunto. Preencha a tabela `lâmina | melhor versão | por quê`. Se alguma lâmina de uma versão anterior é melhor que a nova, não passa: traga a anterior (refazendo o roteiro se o texto mudou) ou supere-a.
+10. **Imagem e frase contam a mesma coisa.** Para cada lâmina, diga em uma frase o que a imagem mostra e o que o texto diz. Se não batem, não passa (ex.: envelope de pagamento em "42 HORAS" na D04 V3; ele era do SALÁRIO). Imagem herdada de outra versão depois de o texto mudar é o caso mais comum.
+11. **Ao lado das réguas.** Ponha a peça em miniatura entre duas peças aprovadas (D02 V2, D03 V2 ou D01 V5) e leia o DNA delas na `c3-direcao-de-arte`. Pergunte: "o cliente postaria esta peça ao lado delas sem notar queda?". Sinais objetivos de queda, cada um bloqueia:
+    - texto de apoio abaixo de 27 px no feed (ou equivalente proporcional no 1080×1440);
+    - área morta: mais de um terço da lâmina sem função (nem respiro intencional ao redor do protagonista, nem imagem);
+    - lâmina sem jogo de palavras e sem imagem que toque o texto;
+    - 3 ou mais lâminas com o mesmo esqueleto (ex.: título no topo à esquerda + imagem no canto inferior direito);
+    - capa com fonte de título ou fundo diferente do miolo;
+    - linguagem de aplicativo: pílulas de dia da semana, bolinhas numeradas, ícones finos em círculos, pontinhos de progresso, cartões de interface (o "visual de IA" reprovado em 07/12).
+12. **Cópia do DNA errado.** A peça repete a fonte, a cor e o objeto de uma aprovada em outro tema? Não passa: o DNA é o motivo, não o visual.
 
 ## Crítica do grid do mês
 Antes da produção, aplique os testes 2 e 7 ao grid inteiro: o mês parece uma coleção com variedade, ou várias peças com o mesmo esqueleto? Aponte os pares parecidos demais e qual peça deve mudar e em qual eixo.
@@ -77,16 +91,25 @@ Em português, sem nota numérica de gosto:
 
 ```
 Peça: <nome / artboard>
-Veredito: entregar | corrigir antes | refazer o conceito
+Veredito: entregar | corrigir antes | refazer o conceito | bloqueada pela trava
 
 Testes
 1. Troca de tema: passa | não passa — <evidência>
 ... (os 8)
+
+Trava de nível
+9. Regressão entre versões: passa | não passa
+   | lâmina | melhor versão | por quê |
+10. Imagem e frase: passa | não passa — <lâminas que não batem>
+11. Ao lado das réguas: passa | não passa — <sinal de queda e onde>
+12. Cópia do DNA errado: passa | não passa
 
 Correções (no máximo 5, da mais importante para a menos)
 1. [verbo] <o que mudar, onde e por quê>
 ```
 
 - "Refazer o conceito" quando falham os testes 1 ou 2: ajuste fino não salva peça genérica.
+- "Bloqueada pela trava" quando falha qualquer teste de 9 a 12. A peça não vai para o cliente: volta para a `c3-direcao-de-arte` com as correções (até 2 rodadas). Depois disso, entra no relatório do mês como vermelha, com a dúvida específica.
+- Semáforo para a folha de contato do mês: verde (entregar, trava passou), amarelo (entregar com uma ressalva dita em uma frase), vermelho (bloqueada ou depende de decisão do cliente).
 - Verbos: **destilar**, **mais ousado**, **mais contido**, **realinhar**, **trocar imagem**, **corrigir texto**.
 - Se tudo passa, diga "entregar" e não invente correções.

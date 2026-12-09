@@ -26,6 +26,7 @@ Em dezembro de 2026 as peças ficaram genéricas e idênticas. Não repita:
 3. Adjetivos sem definição ("mais personalidade", "mais limpo") levaram a reações extremas: efeitos empilhados ou cópia de um molde.
 4. Um carrossel aprovado virou molde para todos. Aprovação vale para a peça, não para o sistema inteiro.
 5. Imagens repetidas: a imagem da capa reaparecendo no miolo e a mesma imagem em carrosséis diferentes.
+6. Na passagem de "lâmina aprovada" para "pack produzido" a qualidade caía: tudo igual, sem personalidade ou tudo junto. A regra era guardada, o motivo não; o mês era produzido numa conversa só; e ninguém comparava a peça nova com as versões anteriores dela. Ver DNA das peças aprovadas e Produção em escala.
 
 ## Sistema aprovado (dezembro de 2026)
 Consolidado em 04/12/2026 depois de D02, D01 V5 e D03 V2. É régua de **nível**, não molde: cada carrossel novo tem linguagem própria (fonte do cardápio, cor de campo, dispositivo, imagens), mas entrega o mesmo impacto.
@@ -66,6 +67,24 @@ Rejeitados e por quê: D01 V1 (creme + serifa + anel: fraco, sem impacto), D01 V
 
 Toda peça nova é comparada lado a lado com a régua do seu tipo. A régua mostra o nível, não o molde.
 
+## DNA das peças aprovadas (régua de nível, não molde)
+Uma peça aprovada vale pelo **motivo** de ter funcionado, não pelo layout. Antes de criar, leia o DNA abaixo e pergunte: "o que faz o mesmo papel no meu tema?". Nunca copie a fonte, a cor ou o esqueleto da peça.
+
+| Peça | Por que funcionou (o DNA) | O que NÃO levar para outra peça |
+| --- | --- | --- |
+| **D01 V5** "Leia a sua pele" | O objeto de trabalho se funde com a palavra-tema (capacete com protetor de nuca atravessando PELE). Cada lâmina tem um número ou palavra que **é** a informação (263 MIL; o sol 3D entre 10H e 16H). Um único bloco de cor muda de lugar a cada lâmina. | Bebas + laranja, o bloco verde-água, o capacete |
+| **D02 V2** Acidentes | O dado vira objeto (834.048 em 3D). Cada lâmina tem uma foto P&B dramática própria, que mostra o assunto daquela frase. A palavra técnica ganha corpo (FAP vazado com o manômetro atravessando). | Fundo escuro, neon, o número em 3D |
+| **D03 V2** Gente nova | Um jogo de palavras diferente em cada lâmina: kit de EPI atravessando 1º DIA, INTE/GRA/ÇÃO com a pessoa no vão, SUSTO vazado com a luva de pare. A página full tela respira entre lâminas densas. | Unbounded, roxo, papel, o kit |
+| **D04 V1** (04/12, lâminas que o cliente apontou como melhor diagramadas) | **A imagem é escolhida pela frase da lâmina:** 6X1 riscado vira 5X2 com os cubos; o relógio cruza 44H → 42H → 40H; o envelope de pagamento ao lado de SALÁRIO "não diminui"; a pessoa sobreposta ao 15/01 vazado; o 2 gigante sobre a foto de pai e filha na folga. | O relógio, o envelope, os cubos |
+| Carrossel "protetor solar também é ferramenta de trabalho" | Acabamento: apoio legível, coluna estreita, protagonista grande sangrando pela borda, uma cor de acento forte. | O círculo de cor, o título em 3 camadas como fórmula |
+| Teams Dezembro V7 | Arte compacta num bloco do canto, Allura fina, centro livre para a pessoa. | O óculos com a fita |
+
+**A lição comum:** em toda peça aprovada, texto e imagem contam a mesma coisa e se tocam. Se a frase muda, a imagem e o jogo de palavras precisam ser escolhidos de novo.
+
+**Contraexemplo (D04 V3, publicada em 09/12):** o miolo da V1 recebeu o texto do documento por cima, sem refazer as lâminas. O envelope do salário foi parar em "42 HORAS", o relógio ficou ao lado de DOIS DESCANSOS sem cruzar nada, a pessoa só encosta no 15/12, o apoio ficou perto de 16 px, sobraram vazios mortos e a capa ficou com outra fonte e outro fundo. Comparação: `qualidade/D04_comparacao_V1_x_V3.png` nos arquivos do projeto.
+
+Acrescente uma linha nesta tabela sempre que o cliente aprovar uma peça, com o DNA em até 3 frases.
+
 ## Documento oficial das postagens (manda na peça)
 O documento do mês enviado pelo cliente (ex.: "Direção de arte C3 · dezembro de 2026") é a fonte de cada peça. Antes de criar, abra a ficha da peça e siga: tipo e número de páginas, medida e exportação (ex.: 1080×1440), textos que "entram como estão", fonte no rodapé, cor líder, fundo, mascote, composição/dispositivo indicado, "Evitar" e "Cuidados". Itens [PRECISA] bloqueiam a peça. Se uma regra do documento conflitar com este método (fontes, por exemplo), pergunte ao cliente antes; não escolha sozinho.
 
@@ -73,10 +92,21 @@ O documento do mês enviado pelo cliente (ex.: "Direção de arte C3 · dezembro
 1. **Pauta + grid do mês.** Antes de produzir, entregue a PAUTA CRIATIVA (data, tema, conceito, ideia tipográfica, código de composição, título, prompt de imagem, legenda e hashtags) e o **grid do mês**: a matriz (seção Matriz do mês) e um esboço em miniatura de todas as peças lado a lado, na ordem do feed, junto com as últimas publicações. O cliente aprova o lote e o grid antes da produção.
 2. **Uma peça por vez, com acabamento final.** Nada de lotes de esboços rasos (o lote de 15 esboços foi reprovado). Entregue o carrossel completo no nível das réguas; se quiser oferecer um caminho alternativo, ele também vai com acabamento final. Ajustes do cliente viram versão nova em artboard novo, com comparação lado a lado.
 3. **Produção.** Imagens novas para cada peça e cada slide. Montagem no board do mês, um artboard por peça. Nunca substitua uma versão: variação vai para artboard novo.
-4. **Crítica.** Rode `c3-critica-visual` em cada peça e no grid do mês. Corrija o que ela apontar.
+4. **Crítica e trava de nível.** Rode `c3-critica-visual` (8 testes + trava de nível) em cada peça e no grid do mês. Corrija o que ela apontar antes de mostrar ao cliente.
 5. **Registro.** Atualize o Diário de Composições.
 
 **Fundos de Teams:** primeiro um modelo do mês para aprovação; só depois da aprovação gere o fundo de cada pessoa do time (nome e cargo como campos editáveis). O pack é salvo sempre no padrão `Mês_Campanha_Ano`, por exemplo `Dezembro_Laranja_2026` e `Janeiro_Branco_2027`.
+
+## Produção em escala (uma peça por sessão, em paralelo)
+A qualidade cai quando uma conversa só produz o mês inteiro (D02 a D12 de uma vez em 07/12/2026: tudo saiu com "cara de IA") ou quando uma peça aprovada é adaptada colando texto novo no layout (D04 V3). Por isso:
+
+1. **Uma peça = uma sessão.** Depois da pauta aprovada, cada post é produzido numa sessão própria, e várias sessões rodam ao mesmo tempo. A escala vem do paralelismo, não de fazer muitas peças na mesma conversa.
+2. **Pacote de briefing de cada sessão:** a ficha da peça no documento oficial do mês (texto exato), a linha da pauta, o DNA das peças aprovadas (seção acima), as capas das peças vizinhas no grid (para não repetir eixo) e a lista de imagens já usadas no mês. Nada além disso: a sessão não vê as outras peças inteiras, para não copiar.
+3. **Roteiro de lâminas antes do Figma.** Para cada lâmina, uma linha: `frase da lâmina → imagem que conta a mesma coisa → jogo de palavras ou interação → estrutura (diferente da anterior)`. Se a imagem não serve para aquela frase, ela não entra, mesmo que já exista.
+4. **Adaptar texto novo a uma peça aprovada é refazer o roteiro.** Nunca cole o texto novo no layout antigo. Mantenha o DNA, refaça frase → imagem → jogo lâmina por lâmina e reaproveite uma imagem só se ela ainda conta a nova frase.
+5. **Várias versões da mesma peça? Monte a melhor de cada lâmina.** Antes de fechar, ponha todas as versões lado a lado, lâmina por lâmina, e escolha a melhor de cada uma (tabela do teste 9 da crítica). A final pode juntar lâminas de versões diferentes, desde que fique com uma fonte de título e um fundo só. Uma versão nova nunca pode ter lâmina pior que uma anterior.
+6. **Trava de nível.** Rode a `c3-critica-visual` com a trava de nível. Se bloquear, refaça sozinho, até 2 rodadas, sem perguntar ao cliente. Se ainda bloquear, a peça vai para o relatório como "precisa de você", com a dúvida específica.
+7. **Entrega única do mês.** O cliente recebe uma mensagem só: a folha de contato (todas as lâminas do mês em miniatura, uma linha por peça, na ordem do feed), o semáforo de cada peça (verde: passou na trava; amarelo: passou com ressalva, dita em uma frase; vermelho: precisa de decisão) e os arquivos prontos. Ele só precisa olhar os amarelos e vermelhos.
 
 ## Fluxo de cada peça
 
@@ -216,6 +246,9 @@ Antes de montar, escreva o plano em 4 linhas: cor (4 a 6 hex), tipografia (códi
 
 ## Nunca
 - Copiar o sistema de uma peça aprovada para outro tema.
+- Colar texto novo num layout aprovado sem refazer o roteiro de lâminas (frase → imagem → jogo).
+- Produzir várias peças do mês na mesma conversa.
+- Entregar uma versão com lâmina pior que a de uma versão anterior.
 - Variar só a fonte e a cor.
 - Repetir imagem ou empilhar efeitos.
 - Trocar o fundo a cada página do carrossel.
