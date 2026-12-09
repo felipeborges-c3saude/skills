@@ -52,6 +52,13 @@ Os 8 testes conferem regras. A trava confere **nível**: a peça não pode ficar
     - capa com fonte de título ou fundo diferente do miolo;
     - linguagem de aplicativo: pílulas de dia da semana, bolinhas numeradas, ícones finos em círculos, pontinhos de progresso, cartões de interface (o "visual de IA" reprovado em 07/12).
 **Capa (vale dobrado):** compare só com a capa da régua principal (protetor solar), nunca com as capas de D01 a D04, que o cliente não aprovou como referência de capa. Confira glow ou luz no título, nenhuma forma de cor fingindo ser objeto (sol falso), recorte sem halo, sombra de contato, kerning. Qualquer falha na capa bloqueia, mesmo com o miolo bom.
+**Capa: diagramação e tipografia (cliente, 09/12/2026, sobre a D06 V4).** A trava aprovou a capa da D06 V4 só por ter os itens da lista (glow, nada de sol falso, recorte limpo), e o cliente achou que a diagramação e a tipografia não estavam no nível. Confira também, e qualquer "não" bloqueia:
+    - **Medida e eixo:** as linhas do título têm a mesma medida ou um eixo claro (bloco justificado, borda esquerda comum ou eixo central). Linha solta mais curta sem motivo, ou data que sai da margem de um lado e começa antes dela do outro, não passa.
+    - **Um gigante só:** só um elemento tem escala de protagonista. Título e data na mesma faixa de tamanho, disputando o olhar, não passa.
+    - **Linha leve encolhida:** a linha leve do título (Light) precisa ter peso visual próprio, não pode virar rodapé. Light abaixo de ~70 px no 1080×1440 ou menor que um terço da palavra gigante não passa.
+    - **Faixa morta entre blocos:** não pode sobrar uma faixa vazia sem função entre o título e o protagonista (na V4, ~150 px entre "o S-2220 e o S-2240" e a data).
+    - **Manuscrita legível:** a manuscrita cruza só a base da palavra de cima. Se encobrir mais de um terço da altura das letras, não passa.
+    - **Ordem de leitura:** a ordem em que o olho lê precisa bater com a hierarquia do briefing (ex.: D06, "data, título, número, item").
 12. **Cópia do DNA errado.** A peça repete a fonte, a cor e o objeto de uma aprovada em outro tema? Não passa: o DNA é o motivo, não o visual.
 
 ## Crítica do grid do mês
