@@ -31,6 +31,10 @@ Em dezembro de 2026 as peças ficaram genéricas e idênticas. Não repita:
 ## Sistema aprovado (dezembro de 2026)
 Consolidado em 04/12/2026 depois de D02, D01 V5 e D03 V2. É régua de **nível**, não molde: cada carrossel novo tem linguagem própria (fonte do cardápio, cor de campo, dispositivo, imagens), mas entrega o mesmo impacto.
 
+**Linguagem atual (cliente, 11/12/2026):** D06 eSocial e D07 Saúde Mental (`dezembro_2026/D06_final` e `dezembro_2026/D07`). As próximas peças partem desse sistema claro e podem somar os **estilos em camadas** (seção abaixo) e os **mascotes** (seção Mascotes).
+
+**Referências do cliente são sobre diagramação e criativo, nunca sobre cor (cliente, 11/12/2026).** Quando o Felipe manda uma referência, traduza a diagramação, a hierarquia, o uso das imagens, as camadas e os jogos de palavras. A cor continua sendo a da paleta e da hierarquia vigentes, com fundo claro como padrão. Fundo escuro, verde-escuro, neon ou a cor de outra marca na referência não liberam nada.
+
 ### Réguas
 | Peça | O que ela ensina |
 | --- | --- |
@@ -69,6 +73,36 @@ Rejeitados e por quê: D01 V1 (creme + serifa + anel: fraco, sem impacto), D01 V
 
 Toda peça nova é comparada lado a lado com a régua do seu tipo. A régua mostra o nível, não o molde.
 
+### Estilos em camadas (cliente, 11/12/2026)
+Referência: `references/referencia_camadas_FAP.png` (posts com 3.394 / 9.315, "Registro único", "Causa registrada" e "Conferência do FAP"). O cliente gosta da **diagramação e do uso das imagens**; o fundo verde-escuro delas **não** vale (ver Referências do cliente). Tudo abaixo é traduzido para o sistema claro do D06/D07.
+
+**Os quatro planos, de trás para a frente:**
+1. **Foto em duotone clara.** Foto real em duotone da marca (roxo #60378D ou verde-água #009291 nas sombras, #F7F7FC nas luzes), ocupando um terço a metade da lâmina e sumindo em fade para o fundo claro. Nunca escurecida, nunca chapada, nunca no fundo inteiro com texto em cima.
+2. **Palavra gigante vazada ou esmaecida.** A sigla ou palavra-tema (FAP, CAT, ASO, NR, 15/01) em contorno de 2 a 3 px na cor primária, ou cheia a 6–10% (I12), sangrando pela borda.
+3. **Recorte na frente.** Pessoa ou objeto recortado de verdade, sobrepondo parte da palavra (I01), com sombra de contato. Nunca cobre a primeira letra nem mais de 1/3 da altura da letra-chave.
+4. **Cards de vidro pequenos.** No máximo dois: branco a 70–80% com desfoque, borda branca de 1 px, cantos de 16–24 px, sombra suave, ícone de linha ou check em verde-água e texto em Poppins 22–26 px. Podem encostar no recorte, nunca no rosto.
+
+**Elementos de navegação** (usar os que a lâmina pedir, não todos):
+- **Etiqueta de etapa**: "ETAPA 1" em Poppins Medium 18–20 px, caixa alta, espaçamento +8%, verde-água, logo acima do título.
+- **Passos ligados**: 01, 02 e 03 em fonte de título 56–72 px, ligados por uma linha fina (1–2 px) com pontos, cada um com rótulo curto em Poppins embaixo.
+- **Números gigantes como protagonista**: um ou dois números lado a lado (até 220 px), cada um com rótulo em caixa alta embaixo e a fonte citada no rodapé.
+- **Par errado/certo em chips**: um chip esmaecido com ✕ ("Não entra no FAP") ao lado de um chip cheio em verde-água com ✓ ("Corrigir com o registro").
+- **Batimento no rodapé**: a linha de pulso atravessa a base na cor de detalhe, com o logo solto e o marcador de página. Já faz parte da moldura; aqui ele pode subir e virar a linha que liga os passos.
+
+**Layouts em camadas** (código de composição C21 no Catálogo de Famílias; entram no miolo junto com M1 a M8, e o código vai para o Diário):
+| Código | Layout | Quando usar |
+| --- | --- | --- |
+| L1 | Dados em dupla: mosaico de 2–3 fotos duotone no terço superior em fade, dois números gigantes lado a lado na base com rótulos e fonte | Capa ou lâmina de dado |
+| L2 | Retrato + etiqueta: pessoa recortada grande numa lateral sobre a palavra-eco vazada; etiqueta + título no topo do outro lado; dois cards de vidro empilhados embaixo | Conceito com um rosto real (registro, função, exame) |
+| L3 | Passos ligados: foto macro em duotone num canto (mão assinando, carimbo), etiqueta + título no topo, 01-02-03 ligados por linha e um card com check | Processo, checklist, prazo em etapas |
+| L4 | Objeto sobre a sigla: sigla gigante vazada no topo sangrando, objeto 3D recortado na frente dela, etiqueta + título embaixo e o par errado/certo em chips | Termo técnico, norma, indicador (FAP, NR, CAT) |
+
+Regras dos estilos em camadas:
+- Os cards são o efeito de destaque da lâmina: numa lâmina em camadas não entra mosaico nem máscara extra (a foto duotone do plano 1 é fundo, não efeito).
+- No máximo 4 planos e 7 elementos (dial padrão); na capa, 8.
+- Um layout em camadas não se repete em lâminas seguidas, e o carrossel continua com um fundo só.
+- O texto nunca fica sobre rosto, e o card nunca tampa o rosto nem o objeto principal.
+
 ## DNA das peças aprovadas (régua de nível, não molde)
 Uma peça aprovada vale pelo **motivo** de ter funcionado, não pelo layout. Antes de criar, leia o DNA abaixo e pergunte: "o que faz o mesmo papel no meu tema?". Nunca copie a fonte, a cor ou o esqueleto da peça.
 
@@ -80,6 +114,8 @@ Uma peça aprovada vale pelo **motivo** de ter funcionado, não pelo layout. Ant
 | **D03 V2** Gente nova | Um jogo de palavras diferente em cada lâmina: kit de EPI atravessando 1º DIA, INTE/GRA/ÇÃO com a pessoa no vão, SUSTO vazado com a luva de pare. A página full tela respira entre lâminas densas. | Unbounded, roxo, papel, o kit |
 | **D04 V1** (04/12, lâminas que o cliente apontou como melhor diagramadas) | **A imagem é escolhida pela frase da lâmina:** 6X1 riscado vira 5X2 com os cubos; o relógio cruza 44H → 42H → 40H; o envelope de pagamento ao lado de SALÁRIO "não diminui"; a pessoa sobreposta ao 15/01 vazado; o 2 gigante sobre a foto de pai e filha na folga. | O relógio, o envelope, os cubos |
 | Teams Dezembro V7 | Arte compacta num bloco do canto, Allura fina, centro livre para a pessoa. | O óculos com a fita |
+| **D06 eSocial** (aprovada em 11/12/2026, linguagem atual) | O prazo é a capa: 15/01 gigante com um carimbo 3D batendo na data transforma "prazo" em objeto. Cada conferência é uma lâmina numerada com um recurso próprio que conta aquela frase (linha do tempo dezembro → 15/01, fichas de ASO em escada, checklist em duas colunas, trabalhador de costas em P&B, selo 3D de processado). O fecho termina com um sorriso humano ("merece sair no horário"). | O carimbo, o 15/01, o marca-texto lilás e o número em círculo como fórmula |
+| **D07 Saúde Mental** (aprovada em 11/12/2026, linguagem atual) | Duas poltronas vazias contam a conversa que ainda não aconteceu e viram o fio do carrossel: sala inteira na capa, as duas se encarando em "pergunte", juntas no fecho "Cuidar começa por ouvir" com Allura em "ouvir". O dado mora num balão de fala 3D (546.254), e a escuta é uma porta com coração. Acolhimento sem nenhum clichê de cérebro ou coração. | As poltronas, o balão 3D, o lilás |
 
 **Capas (cliente, 09/12/2026):** nas réguas D01 V5, D02 V2, D03 V2 e D04 V1 valem o miolo e as lâminas; as capas delas **não** são referência de capa (o cliente não gosta delas). A referência de capa é a da régua principal, já com as melhorias pedidas: glow no título e nada de forma de cor fingindo ser objeto. A capa recebe a maior parte do esforço da peça: acabamento de detalhe (luz, sombra de contato, recorte limpo, kerning do título) antes de qualquer lâmina do miolo.
 
@@ -157,7 +193,7 @@ Uma linha por peça, com 7 eixos:
 | Eixo | Valores |
 | --- | --- |
 | Interação texto-imagem | I01 a I12 |
-| Protagonista | objeto 3D, pessoa recortada, mãos, foto de cena, tipografia, mascote, colagem/mosaico |
+| Protagonista | objeto 3D, pessoa recortada, mãos, foto de cena, tipografia, mascote, colagem/mosaico (mascote só conta como protagonista quando é o assunto da lâmina; apontando um número, o protagonista é o número) |
 | Ponto de vista | macro (detalhe), plano médio, vista de cima, cena ampla |
 | Massa do texto | topo, base, lateral esquerda, lateral direita, diagonal, centro |
 | Fundo | branco, claro com brilho, cor da marca chapada, foto, escuro (máx. 1 a cada 6) |
@@ -228,7 +264,31 @@ Máscaras: letra, arco, círculo ou forma orgânica, uma por peça, com duotone 
 - Pessoas reais e diversas em situação de trabalho real (obra, campo, fábrica, escritório, clínica). Nunca texto sobre o rosto.
 - Para temas importantes, gere 2 opções.
 
-### 8. Carrossel em três camadas
+### 8. Mascotes (cliente, 11/12/2026)
+A C3 tem dois mascotes, gatinhos de pelúcia com capacete C3. Eles são **personagens da cena**: interagem com o post, nunca entram como figurinha.
+
+| Arquivo | Mascote | Quando entra |
+| --- | --- | --- |
+| `mascote_gato_saude.png` | Saúde: pijama verde-água, estetoscópio, prancheta, capacete "Saúde Ocupacional" | Só em temas de **saúde**: exames e ASO, saúde mental, campanhas de saúde do mês, vacinação, afastamentos, ergonomia, bem-estar |
+| `mascote_gato_seguranca.png` | Segurança do Trabalho: uniforme escuro, suspensório refletivo, óculos, luva, botas, capacete "Segurança do Trabalho" | Só em temas de **segurança do trabalho**: EPI, NRs de segurança, acidentes e CAT, CIPA e SIPAT, riscos ambientais, Abril Verde |
+
+Os recortes atuais (fundo transparente, refeitos em 11/12/2026) ficam na raiz dos arquivos do projeto e em `references/`. Os anteriores estão em `backup/mascotes_ate_2026-12-11/`, e a imagem de origem em `biblioteca/mascotes/`.
+
+**Regras:**
+- **Um mascote por peça** e só quando o tema pedir. Se a peça mistura saúde e segurança, vale o foco dela; na dúvida, sem mascote. Nunca os dois juntos, salvo pedido do cliente.
+- **Sempre interagindo, numa posição diferente a cada uso.** Repertório:
+  - **Espiando pela borda**: corpo cortado pela margem, só cabeça, patas e capacete à vista.
+  - **Segurando ou apresentando um card**: a pata encosta no card de vidro ou na lista.
+  - **Apontando o número**: ao lado do número gigante, com a pata ou a prancheta indicando o dado.
+  - **Sentado ou apoiado no título**: em cima da palavra gigante, com sombra de contato na letra (I07).
+  - **Saindo de trás da palavra vazada**: aparece entre as letras, que passam na frente dele (I01).
+  - **No fecho, ao lado do botão**: acenando ou com o polegar para cima, encostado no CTA.
+- **Nunca** centralizado como figurinha, flutuando sem contato com nada, sobre texto ou rosto, espelhado (o logo do uniforme fica invertido), recolorido, deformado ou com o uniforme e os logos redesenhados.
+- **Escala:** de 25% a 45% da altura da lâmina; espiando pela borda pode ser menor. Sempre com sombra de contato no fundo claro.
+- **Pose nova:** o arquivo tem uma pose só (polegar para cima). Para as outras posições, gere a pose no Higgsfield usando o PNG como referência de personagem (mesmo gato, mesmo uniforme, mesmos logos), recorte de verdade e salve em `biblioteca/mascotes/` com o nome da pose. Se o personagem mudar, descarte.
+- **Dosagem:** no carrossel, o mascote aparece em até 2 lâminas, em posições diferentes. No mês, ele não entra em todas as peças, e duas peças seguidas no feed não usam mascote.
+
+### 9. Carrossel em três camadas
 **Moldura C3 (fixa):** grade e margem de 84 px, rodapé leve com linha de batimento na cor do tema e logo solto (sem barra ou pílula de rodapé: logo branca em fundo escuro, logo colorida em fundo claro), marca d'água do logo cinza a 7–10%, um fundo para o carrossel inteiro, última página com o botão "SOLICITE SUA PROPOSTA" quando o documento oficial do mês pedir. **Nunca** colocar nome ou telefone comercial (Kaylane / WhatsApp) na arte (cliente, 07/12/2026).
 
 **Dispositivo (próprio de cada carrossel):** um elemento que só aquele tema tem e que atravessa todas as páginas, mudando um pouco a cada uma: objeto que se move entre páginas, forma que cresce, contagem visível, porta que se abre, linha do tempo. Dois carrosséis da mesma quinzena não usam o mesmo tipo de dispositivo.
@@ -247,8 +307,8 @@ Máscaras: letra, arco, círculo ou forma orgânica, uma por peça, com duotone 
 
 Um layout não se repete em páginas seguidas; no máximo 2 páginas com o mesmo layout; dois carrosséis da quinzena não usam a mesma sequência. A massa do texto alterna entre páginas.
 
-### 9. Plano e registro
-Antes de montar, escreva o plano em 4 linhas: cor (4 a 6 hex), tipografia (código do cardápio e papel de cada peso), layout (esboço ASCII) e princípio (o que torna esta peça específica). Depois da crítica, registre no Diário: código de composição, interação, intensidade, fonte (F01–F12) e dispositivo.
+### 10. Plano e registro
+Antes de montar, escreva o plano em 4 linhas: cor (4 a 6 hex), tipografia (código do cardápio e papel de cada peso), layout (esboço ASCII) e princípio (o que torna esta peça específica). Depois da crítica, registre no Diário: código de composição, interação, intensidade, fonte (F01–F12), dispositivo, layouts de miolo (M1–M8, L1–L4) e mascote com a posição usada, quando houver.
 
 ## O que o cliente valoriza (dezembro de 2026)
 1. A capa é o principal elemento. Capa simples derruba o post inteiro.
@@ -269,4 +329,6 @@ Antes de montar, escreva o plano em 4 linhas: cor (4 a 6 hex), tipografia (códi
 - Repetir imagem ou empilhar efeitos.
 - Trocar o fundo a cada página do carrossel.
 - Poppins no título principal; mais de uma fonte de título na peça.
+- Usar a cor de uma referência do cliente: referência é diagramação e criativo, a cor é sempre a da paleta.
+- Mascote como figurinha centralizada, os dois mascotes juntos, ou mascote fora do seu tema.
 - Clichês: estetoscópio com coração, aperto de mão de banco, lâmpada, globo, cadeado, texto sobre rosto, ícone 3D sem conceito, tudo centralizado toda vez.
